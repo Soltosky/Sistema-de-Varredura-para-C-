@@ -4,7 +4,7 @@
 ````markdown
 # Sistema de Varredura para Linguagem C-
 
-## 🧠 Descricao
+##  Descricao
 
 Este programa implementa um **Analisador Lexico (Scanner)** para a linguagem **C-**. O analisador tem a funcao de ler um arquivo contendo codigo-fonte em C-, identificar e extrair os tokens (marcas) validos e ignorar elementos como espacos em branco e comentarios.
 
@@ -16,11 +16,11 @@ Este programa implementa um **Analisador Lexico (Scanner)** para a linguagem **C
 * **Simbolos Especiais e Operadores:** `+`, `-`, `*`, `/`, `<`, `<=`, `>`, `>=`, `==`, `!=`, `=`, `;`, `,`, `(`, `)`, `[`, `]`, `{`, `}`
 * **Ignorados:** Espacos em branco, quebras de linha e comentarios de bloco (`/* ... */`).
 
-## 👥 Integrantes
+##  Integrantes
 
 * Mateus Soltosky Dallamico
 
-## 🚀 Como Compilar e Executar
+##  Como Compilar e Executar
 
 O sistema de varredura utiliza o arquivo `scanner.c`.
 
